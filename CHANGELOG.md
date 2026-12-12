@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-23)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -35,13 +35,24 @@
 
 <!-- /.features -->
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364)
+-   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="issues">
 
 ### Closed Issues
 
-A total of 2 issues were closed in this release:
+A total of 3 issues were closed in this release:
 
-[#10801](https://github.com/stdlib-js/stdlib/issues/10801), [#12890](https://github.com/stdlib-js/stdlib/issues/12890)
+[#10801](https://github.com/stdlib-js/stdlib/issues/10801), [#12890](https://github.com/stdlib-js/stdlib/issues/12890), [#16910](https://github.com/stdlib-js/stdlib/issues/16910)
 
 </section>
 
@@ -53,6 +64,11 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`7d9be3e`](https://github.com/stdlib-js/stdlib/commit/7d9be3ed19ffff4f177ea2485a19ceaf7384a687) - **docs:** update examples [(#17387)](https://github.com/stdlib-js/stdlib/pull/17387) _(by stdlib-bot)_
+-   [`092c26e`](https://github.com/stdlib-js/stdlib/commit/092c26e78e05a78be60e0fa6ee58f3421f497705) - **refactor:** align and simplify `array` TypeScript declarations [(#12366)](https://github.com/stdlib-js/stdlib/pull/12366) _(by Philipp Burckhardt)_
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - **fix:** correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364) _(by Philipp Burckhardt, Athan Reines)_
+-   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
+-   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - **fix:** return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937) _(by SARTHAK)_
 -   [`f91b31b`](https://github.com/stdlib-js/stdlib/commit/f91b31b6f7b190b4929ec93cd691416e5db67db3) - **docs:** update namespace table of contents [(#16635)](https://github.com/stdlib-js/stdlib/pull/16635) _(by stdlib-bot)_
 -   [`7dc1831`](https://github.com/stdlib-js/stdlib/commit/7dc18312d916c5f20e5b63dd45b44307093336d0) - **docs:** fix heading levels [(#16624)](https://github.com/stdlib-js/stdlib/pull/16624) _(by Philipp Burckhardt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
@@ -124,7 +140,7 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 11 people contributed to this release. Thank you to the following contributors:
+A total of 12 people contributed to this release. Thank you to the following contributors:
 
 -   Aniket Sonawane
 -   Athan Reines
@@ -134,6 +150,7 @@ A total of 11 people contributed to this release. Thank you to the following con
 -   Muhammad Haris
 -   Philipp Burckhardt
 -   Rohit R Bhat
+-   SARTHAK
 -   Siddhartha Mondal
 -   anee3
 -   titanniya542-spec
